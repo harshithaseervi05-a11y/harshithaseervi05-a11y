@@ -3,6 +3,10 @@
 <h3 align="center">Final-Year ECE Student | VLSI | Embedded Systems | AWS Cloud (Learning)</h3>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=8B7CF6&center=true&vCenter=true&multiline=true&width=700&height=90&lines=Exploring+VLSI+and+Embedded+Systems%3BBuilding+with+Linux+and+AWS+Cloud%3BLearning+in+public%2C+step+by+step" alt="Typing introduction">
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/harshitha-seervi9"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/harshithaseervi05-a11y"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://builder.aws.com/"><img src="https://img.shields.io/badge/AWS%20Builder%20Center-Learning-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Builder Center"></a>
